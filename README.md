@@ -9,7 +9,7 @@ The project uses four main OOP ideas:
 - **Inheritance:** `Car`, `Motorcycle` and `Truck` extend `Vehicle` and reuse its fields and methods. `ElectricCar` extends `Car`, which adds one more level.
 - **Abstraction:** `Vehicle` is an abstract class. It says that every vehicle can start and stop its engine, but each subclass decides how.
 - **Composition and aggregation:** each `Vehicle` has a `Driver` object, and one `Driver` can be assigned to several vehicles.
-- - **Encapsulation:** most fields are `private`, while `brand` and `year` are `protected` for the subclasses. Constructors check the data, and the driver can be changed only through `setDriver()`.
+- **Encapsulation:** most fields are `private`, while `brand` and `year` are `protected` for the subclasses. Constructors check the data, and the driver can be changed only through `setDriver()`.
 
 ## B. Class Hierarchy
 
