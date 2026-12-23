@@ -1,4 +1,4 @@
-/**Abstract superclass for all vehicles.It stores the common data and leaves the engine behaviour to the subclasses.*/
+/** Abstract superclass for all vehicles. It stores the common data and leaves the engine behaviour to the subclasses. */
 public abstract class Vehicle {
     private static final int FIRST_CAR_YEAR = 1886;
 
