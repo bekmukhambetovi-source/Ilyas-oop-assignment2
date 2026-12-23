@@ -67,8 +67,6 @@ javac *.java
 java Main
 ```
 
-The tests check each subclass separately, the overridden methods, constructor chaining, the driver relationships, the vehicle array and invalid data.
-
 ## D. Screenshots
 
 Program output with all vehicles and their drivers:
@@ -78,4 +76,5 @@ Program output with all vehicles and their drivers:
 ## E. Reflection
 
 Inheritance made the design simpler because `brand`, `year` and the driver are written only once in `Vehicle`. `Car`, `Motorcycle` and `Truck` reuse them and add only their own fields. Method overriding helped customize the behavior: the loop in `Main` calls the same `startEngine()` for every vehicle, but each class prints its own message.
+
 The main difficulty was choosing between `protected` and default access. I used `protected` for `brand` and `year` because the subclasses need them, and default access for `requireText()` because only classes in the same package use it. All my classes are in one package, so both levels work almost the same here. The real difference appears when a subclass is in another package: it can use `protected` members, but not default ones.
