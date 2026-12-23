@@ -67,13 +67,6 @@ javac *.java
 java Main
 ```
 
-To run the tests, use these commands from the project folder:
-
-```bash
-javac -d out src/*.java test/*.java
-java -cp out VehicleTest
-```
-
 The tests check each subclass separately, the overridden methods, constructor chaining, the driver relationships, the vehicle array and invalid data.
 
 ## D. Screenshots
@@ -81,12 +74,6 @@ The tests check each subclass separately, the overridden methods, constructor ch
 Program output with all vehicles and their drivers:
 
 ![Program output](docs/screenshots/program-output.png)
-
-Test results:
-
-![Test results](docs/screenshots/test-output.png)
-
-## E. Reflection
 
 ## E. Reflection
 
