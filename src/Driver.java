@@ -1,4 +1,4 @@
-/**A driver. Drivers exist independently of vehicles,so one driver can be assigned to several vehicles. */
+/** A driver. Drivers exist independently of vehicles, so one driver can be assigned to several vehicles. */
 public class Driver {
     private final String name;
     private final String licenseNumber;
