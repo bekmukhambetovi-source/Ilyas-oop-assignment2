@@ -1,4 +1,4 @@
-/** Driver program of the Vehicle Management System.*/
+/** Driver program of the Vehicle Management System. */
 public class Main {
 
     public static void main(String[] args) {
